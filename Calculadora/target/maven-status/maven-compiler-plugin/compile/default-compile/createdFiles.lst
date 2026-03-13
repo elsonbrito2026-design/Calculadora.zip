@@ -1,0 +1,17 @@
+com\calculadora\view\components\BotaoCalc.class
+com\calculadora\util\Constantes.class
+com\calculadora\viewmodel\CalculadoraViewModel.class
+com\calculadora\view\modos\PainelCientifico.class
+com\calculadora\util\FormataNumero.class
+com\calculadora\core\RatPack.class
+com\calculadora\view\modos\PainelProgramador.class
+com\calculadora\core\CalcEngine.class
+com\calculadora\view\modos\PainelProgramador$1.class
+com\calculadora\view\components\DisplayPanel.class
+com\calculadora\view\modos\PainelPadrao.class
+com\calculadora\view\components\BotaoCalc$1.class
+com\calculadora\view\CalculadoraView.class
+com\calculadora\view\modos\PainelGrafico.class
+com\calculadora\view\theme\EstiloTema.class
+com\calculadora\view\components\NavLateral.class
+com\calculadora\Main.class
